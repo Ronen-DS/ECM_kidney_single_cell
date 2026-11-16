@@ -154,21 +154,3 @@ this repository) was used unchanged. Stages 03-06 were rerun from that
 checkpoint, each in a clean R session. See
 `results/verification/runtime_memory_per_stage.tsv` for timing/memory per
 stage, including the stage-02 crash.
-
-## AI assistance
-
-Claude Code wrote and ran most of the R code, from my specifications, and
-assembled this repository. All analytical decisions were mine, and AI
-suggestions were accepted only after I checked them against the data.
-Perplexity was used to check for support in the literature for biological
-aspects (for example endothelial involvement in kidney cancer) and for
-citation verification. Claude (chat) was used to assist in writing the
-report and Gemini helped find small textual errors. Consequential outputs
-were checked by comparing recomputed QC metrics with cohort B's
-author-supplied fields, cross-checking QC counts against Table 1, and
-verifying reported numbers against the outputs (`results/report_check.tsv`).
-
-## Time spent
-
-Approximately 6 hours of hands-on work, excluding prolonged computational
-runtime on a standard laptop configuration.
