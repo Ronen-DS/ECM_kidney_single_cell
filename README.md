@@ -19,18 +19,18 @@ Verification below for exactly what was independently reproduced from it.
 ## Input data
 
 Raw input data is **not committed** to this repository. Set `CCRCC_DATA_ROOT`
-(the applicant-package folder - read by `config.R` into its own `DATA_ROOT`
+(the task-package folder - read by `config.R` into its own `DATA_ROOT`
 variable) once per machine via a local, gitignored `.Renviron` file at the
 repo root:
 
 ```
-CCRCC_DATA_ROOT=/path/to/applicant-package
+CCRCC_DATA_ROOT=/path/to/task-package
 ```
 
 Expected layout under `DATA_ROOT` (see `config.R` for the exact paths used):
 
 ```
-applicant-package/
+task-package/
   data/rna/cohort_A_GSE227898/   snRNA, 10x raw_feature_bc_matrix archives per specimen
   data/rna/cohort_B_GSE178481/   scRNA, count.csv.gz per specimen (GSE178481_RAW.tar)
   data/rna/cohort_C_GSE159115/   scRNA, one .h5 per specimen
